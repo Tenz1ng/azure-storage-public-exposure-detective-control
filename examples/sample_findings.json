@@ -1,0 +1,54 @@
+[
+  {
+    "control_id": "AZ-STORAGE-001",
+    "control_name": "Azure Storage Public Exposure",
+    "severity": "High",
+    "subscription_id": "<subscription-id>",
+    "resource_group": "rg-detective-control-test",
+    "resource_id": "/subscriptions/<subscription-id>/resourceGroups/rg-detective-control-test/providers/Microsoft.Storage/storageAccounts/<storage-account-name>",
+    "resource_name": "<storage-account-name>",
+    "resource_type": "Microsoft.Storage/storageAccounts",
+    "finding": "Storage account allows blob public access",
+    "remediation": "Disable anonymous blob access at the storage account level and review container ACLs.",
+    "status": "FAILED"
+  },
+  {
+    "control_id": "AZ-STORAGE-001",
+    "control_name": "Azure Storage Public Exposure",
+    "severity": "High",
+    "subscription_id": "<subscription-id>",
+    "resource_group": "rg-detective-control-test",
+    "resource_id": "/subscriptions/<subscription-id>/resourceGroups/rg-detective-control-test/providers/Microsoft.Storage/storageAccounts/<storage-account-name>",
+    "resource_name": "<storage-account-name>",
+    "resource_type": "Microsoft.Storage/storageAccounts",
+    "finding": "Storage account has no private endpoint connections",
+    "remediation": "Configure a private endpoint to restrict access to the storage account over a private network path.",
+    "status": "FAILED"
+  },
+  {
+    "control_id": "AZ-STORAGE-001",
+    "control_name": "Azure Storage Public Exposure",
+    "severity": "High",
+    "subscription_id": "<subscription-id>",
+    "resource_group": "rg-detective-control-test",
+    "resource_id": "/subscriptions/<subscription-id>/resourceGroups/rg-detective-control-test/providers/Microsoft.Storage/storageAccounts/<storage-account-name>",
+    "resource_name": "<storage-account-name>",
+    "resource_type": "Microsoft.Storage/blob container",
+    "finding": "Blob container 'public-test-container' has public access set to 'Blob'.",
+    "remediation": "Set container public access level to 'Private (no anonymous access)'.",
+    "status": "FAILED"
+  },
+  {
+    "control_id": "AZ-STORAGE-001",
+    "control_name": "Azure Storage Public Exposure",
+    "severity": "High",
+    "subscription_id": "<subscription-id>",
+    "resource_group": "rg-detective-control-test",
+    "resource_id": "/subscriptions/<subscription-id>/resourceGroups/rg-detective-control-test/providers/Microsoft.Storage/storageAccounts/<storage-account-name>",
+    "resource_name": "<storage-account-name>",
+    "resource_type": "Microsoft.Storage/storageAccounts",
+    "finding": "Storage account is missing diagnostic settings.",
+    "remediation": "Configure diagnostic settings to send logs and metrics to a Log Analytics workspace, storage account, or event hub.",
+    "status": "FAILED"
+  }
+]

@@ -1,0 +1,6 @@
+azure-mgmt-monitor==6.0.2
+azure-identity
+azure-mgmt-resourcegraph
+azure-mgmt-storage
+azure-communication-email
+pytest
